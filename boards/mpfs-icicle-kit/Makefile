@@ -102,6 +102,7 @@ endif
 # Extra hardware dependency rules for CoreSPI Flash
 #
 EXTRA_SRCS-$(CONFIG_SPI_FLASH_CORESPI) += $(BOARD_DIR)/board_spi.c
+INCLUDES += -Ibaremetal/drivers/fpga_ip/CoreSPI
 
 
 
@@ -118,7 +119,7 @@ INCLUDES += -Iservices/netboot \
             -I$(MSS_ETH_DIR)
 
 SRCS-$(CONFIG_SERVICE_NETBOOT) += \
-    boards/mpfs-icicle-kit/board_eth.c \
+    $(BOARD_DIR)/board_eth.c \
     $(MSS_ETH_DIR)/mss_ethernet_mac.c \
     $(MSS_ETH_DIR)/vsc8662_phy.c \
     $(MSS_ETH_DIR)/null_phy.c

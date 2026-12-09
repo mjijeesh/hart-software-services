@@ -128,7 +128,7 @@ INCLUDES += -Iservices/netboot \
             -I$(MSS_ETH_DIR)
 
 SRCS-$(CONFIG_SERVICE_NETBOOT) += \
-    boards/mpfs-disco-kit/board_eth.c \
+    $(BOARD_DIR)/board_eth.c \
     $(MSS_ETH_DIR)/mss_ethernet_mac.c \
     $(MSS_ETH_DIR)/vsc8221_phy.c \
     $(MSS_ETH_DIR)/null_phy.c
