@@ -3,7 +3,7 @@
 
 
 /* Set to 1 for Port J6 (GEM0), or 0 for Port J7 (GEM1) */
-#define USE_PORT_J6 1
+#define USE_PORT_J6 0
 
 static void videokit_get_mac_address(uint8_t *mac_buf)
 {
